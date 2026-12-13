@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kok-bench-tr"
+version = "0.1.0"
+description = "Reproducible Turkish evaluation for local language models"
+requires-python = ">=3.11"
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "NOTICE", "licenses/CC-BY-4.0.txt"]
+readme = "README.md"
+dependencies = []
+
+[project.optional-dependencies]
+tokenizer = ["tokenizers==0.23.3"]
+
+[project.urls]
+Repository = "https://github.com/ckaraca/kok-bench-tr"
+
+[project.scripts]
+kok-bench = "benchtr.__main__:main"
+
+[tool.setuptools]
+packages = ["benchtr"]
+
+[tool.setuptools.package-data]
+benchtr = ["*.json", "*.jsonl", "*.txt"]
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["I", "E4", "E7", "E9", "F", "B", "C4", "UP"]

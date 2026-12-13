@@ -1,0 +1,6 @@
+{"id":"ornek01","task":"dev","prompt":"Güneşte bırakılan ıslak gömlek neden kurur?\nA) Su buharlaşır\nB) Kumaş donar\nC) Su ağırlaşır\nYanıt:","labels":["A","B","C"],"gold":"A"}
+{"id":"ornek02","task":"dev","prompt":"Dosyaları karıştırmadan ayırmak için hangisi uygundur?\nA) Etiketleri silmek\nB) Renkli klasörler kullanmak\nYanıt:","labels":["A","B"],"gold":"B"}
+{"id":"ornek03","task":"dev","prompt":"Kütüphaneden ödünç aldığım kitabın süresi doldu. Bu yüzden\nA) kapının rengini değiştirdim.\nB) pencereyi boyadım.\nC) kitabı iade ettim.\nYanıt:","labels":["A","B","C"],"gold":"C"}
+{"id":"ornek04","task":"dev","prompt":"Hangi cümlede yazım doğrudur?\nA) Bizde gelelim mi?\nB) Biz de gelelim mi?\nC) Biz de gelelimmi?\nYanıt:","labels":["A","B","C"],"gold":"B"}
+{"id":"ornek05","task":"dev","prompt":"Bir saat kaç dakikadır?\n1) 30\n2) 45\n3) 60\nYanıt:","labels":["1","2","3"],"gold":"3"}
+{"id":"ornek06","task":"dev","prompt":"Bir işçi sabah 8, öğleden sonra 5 ürün hazırladı. Toplam kaç ürün hazırladı?\nYanıtı #### ve ardından tam sayı olarak yaz.\nÇözüm:","gold":"13"}
